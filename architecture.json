@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-german-naturalist-technological-anxiety",
+  "title": "The Root-Song of Polished Surfaces",
+  "tagline": "A naturalist in the Black Forest builds a device to translate the ancient song of the trees, only to hear the dissonant note of his own creation.",
+  "target_words": 61188,
+  "actual_words": 61188,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Nature vs. Technology",
+    "The Limits of Scientific Translation",
+    "Inherited Knowledge and Modernity",
+    "The Anxiety of Quantifying the Sacred"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Patient Vigil of Moss",
+      "words": 5099
+    },
+    {
+      "ch": 2,
+      "title": "A Needle Through the Suture",
+      "words": 5099
+    },
+    {
+      "ch": 3,
+      "title": "The Ghost in the Brushed Aluminium",
+      "words": 5099
+    },
+    {
+      "ch": 4,
+      "title": "A Syllogism in Ancient Stone",
+      "words": 5099
+    },
+    {
+      "ch": 5,
+      "title": "The Dissonant Note",
+      "words": 5099
+    },
+    {
+      "ch": 6,
+      "title": "An Offering on Veined Quartz",
+      "words": 5099
+    },
+    {
+      "ch": 7,
+      "title": "The Bowstring, Drawn",
+      "words": 5099
+    },
+    {
+      "ch": 8,
+      "title": "A Gash of Sterile Light",
+      "words": 5099
+    },
+    {
+      "ch": 9,
+      "title": "The Palimpsest of Polished Surfaces",
+      "words": 5099
+    },
+    {
+      "ch": 10,
+      "title": "A Footnote Revised",
+      "words": 5099
+    },
+    {
+      "ch": 11,
+      "title": "The Vessel of Silence",
+      "words": 5099
+    },
+    {
+      "ch": 12,
+      "title": "An Answer Forged in Green",
+      "words": 5099
+    }
+  ]
+}
